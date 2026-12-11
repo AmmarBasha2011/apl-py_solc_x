@@ -1,0 +1,20 @@
+{
+  "name": "py_solc_x",
+  "package": "py-solc-x",
+  "version": "1.0.0",
+  "title": "مكتبة py_solc_x للغة APL",
+  "description": "مكتبة solcx للغة APL. كلمات عربية للغة APL تلف حزمة solcx.",
+  "entry": "py_solc_x_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-solc-x"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py_solc_x"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py_solc_x"
+}
