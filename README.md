@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة py_solc_x للغة APL
 
 مكتبة solcx للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `solcx`.
